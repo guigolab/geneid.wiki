@@ -48,10 +48,12 @@ so that we selected the numeration 1.1 and 1.2.
 Starting with the move to GitHub, release notes for each tagged version
 (v1.4.4 onward) are published on the
 <a href="https://github.com/guigolab/geneid/releases">GitHub Releases page</a>.
-The list below is a single consolidated historical record of <tt>geneid</tt>
-versions, including those released before the project moved to GitHub. Dates for
-v1.4.4 and later are exact (Git tags / releases); earlier dates are approximate,
-taken from the development history.
+The list below is a high-level summary of <tt>geneid</tt> versions, including
+those released before the project moved to GitHub; for the detailed,
+commit-level record of the CVS era (2000&ndash;2011) see the
+<a href="ChangeLog">full ChangeLog</a>. Dates for v1.4.4 and later are exact
+(Git tags / releases); earlier dates are approximate, taken from the
+development history.
 </font></div>
 
 **v1.4.6** (2026) &mdash; Fixed a segmentation fault during gene-solution recovery on large, gene-dense sequences (chromosome-scale scaffolds), where the number of predicted genes exceeded a fixed internal limit. Added bounds checks throughout the gene-recovery and translation code so oversized predictions truncate with a warning instead of corrupting memory. Raised the default array sizes for modern hardware and added build-time memory profiles (`make MEM=auto|low|medium|high`).
