@@ -192,7 +192,7 @@ All of the files can be obtained from our <a href="https://genome.crg.es/pub/sof
 
 <ul>
 <details close>
-<summary> <tt>geneid v 1.4.4 (current development version):</tt></summary>
+<summary> <tt>geneid v 1.4.6 (current stable version):</tt></summary>
 <p>
 <br>
 </p>
