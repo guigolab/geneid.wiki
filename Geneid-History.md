@@ -2,9 +2,10 @@ Table of contents:
 
 1. [About the authors](#about-the-authors)
 2. [Geneid versions and names](#geneid-versions-and-names)
-3. [Acknowledgements](#Acknowledgements)
-4. [Bibliography](#Bibliography)
-5. [INDEX](https://github.com/guigolab/geneid/wiki)
+3. [Changelog](#changelog)
+4. [Acknowledgements](#Acknowledgements)
+5. [Bibliography](#Bibliography)
+6. [INDEX](https://github.com/guigolab/geneid/wiki)
 
 # About the authors
 
@@ -40,6 +41,34 @@ nomenclature, name: <tt>geneid</tt>. After that, new releases are enhanced versi
 so that we selected the numeration 1.1 and 1.2.
 </font>
 </div>
+
+# Changelog
+
+<div class="bulk"><font size="2" face="arial black">
+Starting with the move to GitHub, release notes for each tagged version
+(v1.4.4 onward) are published on the
+<a href="https://github.com/guigolab/geneid/releases">GitHub Releases page</a>.
+The list below is a single consolidated historical record of <tt>geneid</tt>
+versions, including those released before the project moved to GitHub. Dates for
+v1.4.4 and later are exact (Git tags / releases); earlier dates are approximate,
+taken from the development history.
+</font></div>
+
+**v1.4.6** (2026) &mdash; Fixed a segmentation fault during gene-solution recovery on large, gene-dense sequences (chromosome-scale scaffolds), where the number of predicted genes exceeded a fixed internal limit. Added bounds checks throughout the gene-recovery and translation code so oversized predictions truncate with a warning instead of corrupting memory. Raised the default array sizes for modern hardware and added build-time memory profiles (`make MEM=auto|low|medium|high`).
+
+**v1.4.5** (2018) &mdash; Additional example data and parameter files; a `scripts/` directory of utilities (including `dirRNAseq2geneid.sh`); updated authors, web page and contact email.
+
+**v1.4.4** (2011) &mdash; Fixed an out-of-bounds error in RNA-seq (HSP) evidence processing; fixed an amino-acid translation bug; program renamed `geneid_v1.4`.
+
+**v1.4** (2010) &mdash; UTR exon prediction; support for incorporating NGS / stranded RNA-seq reads as evidence; acceptor profile score added to GFF output.
+
+**v1.3** (2006&ndash;2007) &mdash; First public release of the 1.3 series; U12 (minor-spliceosome) intron prediction (`-U` option, U12 parameter files and profiles, branch-point and poly-pyrimidine-tract scoring); GFF3 output and optional protein-sequence output; the geneid "combiner" for integrating evidence; corrected splice-site prediction at sequence ends.
+
+**v1.2** (2004) &mdash; Processing of multi-FASTA files; option to force the prediction of a complete gene; new parameter files for additional species.
+
+**v1.1** (2002) &mdash; XML output, ORF search, and use of sequence-homology information to improve predictions; roughly twice as fast.
+
+**v1.0** (2000) &mdash; Initial <tt>geneid</tt> release (rewritten from scratch at IMIM, Barcelona, in late 1999).
 
 # Acknowledgements
 
