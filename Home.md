@@ -168,6 +168,26 @@ All of the files can be obtained from our <a href="https://genome.crg.es/pub/sof
 </p>
 
 <p>
+<tt>geneid v 1.5 (latest release):</tt>
+</p>
+
+<ul>
+<details open>
+<summary><em><tt>geneid v 1.5.0</tt> full distribution: source code and documentation</em></summary>
+<br>
+<b>(documentation does not yet reflect new features; for help, type geneid -h)</b><br>
+<a href="https://github.com/guigolab/geneid/archive/refs/tags/v1.5.0.tar.gz">[DOWNLOAD]</a> <br><br>
+<b>Note: </b>Please, verify the check-sum file value<br><br>
+<blockquote>
+<font color="red">Type: md5sum geneid-1.5.0.tar.gz</font><br><br>
+<font color="green">-&gt; de25f2362424f26070b6140057e2d1b0</font>
+</blockquote>
+</details close>
+</ul>
+
+<br>
+
+<p>
 <tt>geneid v 1.4:</tt>
 </p>
 
