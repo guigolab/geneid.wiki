@@ -56,6 +56,8 @@ commit-level record of the CVS era (2000&ndash;2011) see the
 development history.
 </font></div>
 
+**v1.5.1** (2026) &mdash; Fixes a version-consistency oversight from v1.5.0: the README header and the GFF "source" column / `-h` banner (`VERSION`/`SITES` in geneid.h) still read v1.4.6/`geneid_v1.4`. Both now consistently read v1.5. No functional changes.
+
 **v1.5.0** (2026) &mdash; All of the fixed-size internal arrays that v1.4.6 had guarded with truncation warnings (exon/site tables, per-gene records, protein/cDNA buffers, the cross-fragment backup "dumpster") now grow on demand instead of hitting hard caps, removing the old MAXGENE/MAXEXONGENE/MAXAA/NUMEXONS/FSORT limits and the `MEM=low|medium|high` build profiles they required. Extensive in-line documentation was added throughout the core prediction path (gene-assembly, Markov/coding-potential scoring, splice-site building, translation, GFF output, the gene-model rule parser) without renaming any existing identifiers, and several latent copy-paste documentation bugs were found and fixed along the way.
 
 **v1.4.6** (2026) &mdash; Fixed a segmentation fault during gene-solution recovery on large, gene-dense sequences (chromosome-scale scaffolds), where the number of predicted genes exceeded a fixed internal limit. Added bounds checks throughout the gene-recovery and translation code so oversized predictions truncate with a warning instead of corrupting memory. Raised the default array sizes for modern hardware and added build-time memory profiles (`make MEM=auto|low|medium|high`).
